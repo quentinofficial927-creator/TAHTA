@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
-<title>Монгол · Қазақ · ئۇيغۇرچە · བོད་ཡིག · فارسی</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='15' fill='%23007a5e'/%3E%3Crect x='9' y='9' width='46' height='46' rx='11' fill='none' stroke='%23ffffff' stroke-opacity='.45' stroke-width='2.5'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' fill='%23ffffff' text-anchor='middle' font-family='serif'%3E%D8%AA%3C/text%3E%3C/svg%3E" />
+<title>TAHTA تاختا — Монгол · Қазақ · ئۇيغۇرچە · བོད་ཡིག · فارسی</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Serif+Tibetan:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -34,6 +34,16 @@
   body[lang="bo"]{font-family:"Noto Serif Tibetan","Noto Sans",serif}
   button{font:inherit;color:inherit;cursor:pointer;min-height:2.25rem}
   button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+
+  /* ---------- TAHTA brand ---------- */
+  .brand{display:flex;align-items:center;gap:.6rem;flex:0 0 auto}
+  .brand-mark{display:block;flex:0 0 auto}
+  .brand-name{font-weight:800;letter-spacing:.14em;font-size:1.25rem;line-height:1.1;color:var(--ink)}
+  .brand-sub{display:block;font-size:.78rem;font-weight:600;letter-spacing:.02em;color:var(--muted);line-height:1.5}
+  .brand-hero{flex-direction:column;gap:.45rem;text-align:center;margin:.2rem 0 1.1rem}
+  .brand-hero .brand-name{font-size:1.9rem}
+  .brand-hero .brand-sub{font-size:1rem}
 
   /* ---------- header ---------- */
   header{
@@ -237,6 +247,7 @@
   <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="pickerTitle">
     <button class="close-x" id="closePicker" hidden aria-label="✕">✕</button>
     <button class="back-btn" id="backPicker" hidden></button>
+    <div class="brand brand-hero" dir="ltr"><svg class="brand-mark" width="72" height="72" viewBox="0 0 64 64" role="img" aria-label="TAHTA"><rect x="2" y="2" width="60" height="60" rx="15" fill="var(--accent)"/><rect x="9" y="9" width="46" height="46" rx="11" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5"/><text x="32" y="45" font-size="34" font-weight="700" fill="#fff" text-anchor="middle" font-family="'Noto Naskh Arabic',serif">ت</text></svg><div><span class="brand-name">TAHTA</span><span class="brand-sub" lang="ug" dir="rtl">تاختا</span></div></div>
     <h2 id="pickerTitle">Монгол · Қазақ · ئۇيغۇرچە · བོད་ཡིག · فارسی</h2>
     <p class="names" id="pickerSub"></p>
     <div class="lang-grid" id="langGrid"></div>
@@ -244,6 +255,7 @@
 </div>
 
 <header>
+  <div class="brand" dir="ltr"><svg class="brand-mark" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="TAHTA"><rect x="2" y="2" width="60" height="60" rx="15" fill="var(--accent)"/><rect x="9" y="9" width="46" height="46" rx="11" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5"/><text x="32" y="45" font-size="34" font-weight="700" fill="#fff" text-anchor="middle" font-family="'Noto Naskh Arabic',serif">ت</text></svg><div><span class="brand-name">TAHTA</span><span class="brand-sub" lang="ug" dir="rtl">تاختا</span></div></div>
   <div class="head-text">
     <h1 id="uiTitle">Монгол · Қазақ · ئۇيغۇرچە · བོད་ཡིག · فارسی</h1>
     <p class="subtitle" id="uiSubtitle"></p>
@@ -1440,7 +1452,7 @@ function applyUI(){
   document.documentElement.lang=cur;
   document.documentElement.dir=L.dir;
   document.body.lang=cur; document.body.dir=L.dir;
-  document.title=L.native+" — "+ui.title;
+  document.title="TAHTA — "+L.native+" · "+ui.title;
   $("uiTitle").textContent=ui.title;
   $("uiSubtitle").textContent=ui.subtitle;
   $("speedLabel").textContent=ui.speed; $("speedUnit").textContent=ui.unit;

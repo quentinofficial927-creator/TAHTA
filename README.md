@@ -1,6 +1,7 @@
-# Keyboard Typing Practice
+# TAHTA
 
-A keyboard typing practice website for less-used languages, with pronunciation.
+**TAHTA** (Uyghur تاختا — keyboard) is a keyboard typing practice website for
+less-used languages, with pronunciation.
 
 Most typing-practice sites show you a letter but never say it. This one pronounces
 every target letter and word aloud in the target language, so you hear the sound
