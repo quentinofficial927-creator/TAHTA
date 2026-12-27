@@ -22,8 +22,10 @@ while your fingers learn where the key is.
 2. Optionally choose a second language (or none). Its equivalent letter or word
    translation is shown much smaller underneath the main-language letter or word,
    so you understand the meaning while you type.
-3. Practice modes: all letters, top row, home row, bottom row, and words
-   (30 common words aligned across the five languages).
+3. Practice modes: all letters, top row, home row, bottom row, words
+   (100 common words aligned across the five languages), and stories
+   (10 short Aesop fables in each language, typed character by character
+   with a listen button for the whole story).
 4. Every new letter or word is pronounced automatically. Replay it any time with
    the replay button, by clicking the big letter/word card, or with the Space key.
 5. Each on-screen key shows its physical QWERTY key in the bottom-right corner.
@@ -32,7 +34,7 @@ while your fingers learn where the key is.
 
 ## Run it
 
-Everything — including all 326 pronunciation clips — is inside the single
+Everything — including all 726 pronunciation clips — is inside the single
 `index.html` file. Just open it in a browser, or serve it from any static host
 (GitHub Pages, your own website, a subfolder — all fine). No server, no build
 step, no dependencies except an optional Google Fonts stylesheet that degrades
